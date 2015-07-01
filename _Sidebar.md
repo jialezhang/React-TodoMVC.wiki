@@ -1,0 +1,2 @@
+- Flux 对于 Store 的解释
+- Alt 对于 Store 的解释
